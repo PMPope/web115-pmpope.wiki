@@ -1,4 +1,4 @@
-Welcome to the web115-pmpope wiki!
+# Welcome to the web115-pmpope wiki!
 
 <!DOCTYPE html>
 <html dir="ltr" lang="en">
@@ -7,7 +7,7 @@ Welcome to the web115-pmpope wiki!
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="styles/default.css" rel="stylesheet" type="text/css">
-	<title>Philip Pope Web115</title>
+	<title>Philip Pope Web115 Wiki</title>
 	</head>
 	<header>
       <h1><a href="http://students.cpcc.edu/~ppope002/web115/web115.html">Webspace</a>*<a href="http://students.cpcc.edu/~ppope002/web115/intro-2020.html">Introduction</a>*<a href="http://students.cpcc.edu/~ppope002/web115/contract.html">Contract</a></h1>
